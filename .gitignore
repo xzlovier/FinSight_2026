@@ -1,0 +1,35 @@
+# Environments & secrets (never commit API keys!)
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+ENV/
+
+# Raw PDFs and large binary downloads (never commit raw PDFs per repo hygiene)
+data/raw/*.pdf
+data/raw/**/*.pdf
+data/interim/*.jsonl
+
+# Vector DB & local stores
+chroma_db/
+*.duckdb
+*.duckdb.wal
+*.sqlite3
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

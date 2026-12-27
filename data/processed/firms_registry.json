@@ -1,0 +1,107 @@
+[
+  {
+    "firm_id": "DEEPAKNTR",
+    "firm_name": "Deepak Nitrite Ltd",
+    "ticker_nse": "DEEPAKNTR.NS",
+    "bse_code": "506401",
+    "sub_sector": "Advanced Intermediates & Phenolics",
+    "main_feedstocks": [
+      "Benzene",
+      "Propylene",
+      "Cumene",
+      "Toluene",
+      "Ammonia"
+    ],
+    "import_exposure_note": "Moderate-to-high (~35-45% imported feedstocks like cumene/benzene derivatives; expanding backward integration via DCTL)",
+    "pass_through_tier": "Medium",
+    "pass_through_statement": "Formula-linked pricing on select bulk/phenolic contracts mitigates raw material swings with a 1-quarter lag.",
+    "annual_report_url": "https://54thannualintegratedreport.godeepak.com/",
+    "ir_portal_url": "https://www.godeepak.com/",
+    "credit_rating": "AA / Stable",
+    "rating_agency": "ICRA"
+  },
+  {
+    "firm_id": "GNFC",
+    "firm_name": "Gujarat Narmada Valley Fertilizers & Chemicals Ltd",
+    "ticker_nse": "GNFC.NS",
+    "bse_code": "500670",
+    "sub_sector": "Industrial Chemicals (TDI, Acetic Acid) & Fertilizers",
+    "main_feedstocks": [
+      "Natural Gas / LNG",
+      "Toluene",
+      "Methanol",
+      "Benzene",
+      "Rock Phosphate"
+    ],
+    "import_exposure_note": "High LNG/toluene sensitivity (~40-50% imported/import-parity linked); hedged partly via IOCL oil-linked gas contracts",
+    "pass_through_tier": "Low-Medium",
+    "pass_through_statement": "Fertilizer segment enjoys GoI subsidy pass-through for gas; TDI/acetic acid margins track global import parity and anti-dumping protection.",
+    "annual_report_url": "https://www.gnfc.in/statistics-annual-report/",
+    "ir_portal_url": "https://www.gnfc.in/statistics-annual-report/",
+    "credit_rating": "AA / Stable",
+    "rating_agency": "Acuite / CARE"
+  },
+  {
+    "firm_id": "SRF",
+    "firm_name": "SRF Ltd",
+    "ticker_nse": "SRF.NS",
+    "bse_code": "503806",
+    "sub_sector": "Fluorochemicals, Specialty Chemicals & Packaging Films",
+    "main_feedstocks": [
+      "Fluorspar",
+      "Anhydrous Hydrogen Fluoride (AHF)",
+      "Methanol",
+      "Chlorine",
+      "PTA / MEG"
+    ],
+    "import_exposure_note": "Moderate (~35-45% fluorspar/specialty intermediates imported); mitigated by captive AHF backward integration",
+    "pass_through_tier": "High",
+    "pass_through_statement": "Long-term specialty & refrigerant B2B contracts include monthly/quarterly raw material pass-through clauses.",
+    "annual_report_url": "https://www.srf.com/investors/financial-reports/annual-reports",
+    "ir_portal_url": "https://www.srf.com/annual-report-2024-25/",
+    "credit_rating": "AA+ / Stable",
+    "rating_agency": "CRISIL"
+  },
+  {
+    "firm_id": "AARTIIND",
+    "firm_name": "Aarti Industries Ltd",
+    "ticker_nse": "AARTIIND.NS",
+    "bse_code": "524208",
+    "sub_sector": "Benzene & Toluene Value-Chain Specialty Chemicals",
+    "main_feedstocks": [
+      "Benzene",
+      "Toluene",
+      "Nitric Acid",
+      "Chlorine",
+      "Caustic Soda"
+    ],
+    "import_exposure_note": "Low-to-moderate (~20-30% imported; domestic benzene sourced predominantly from Indian refineries on import-parity pricing)",
+    "pass_through_tier": "High",
+    "pass_through_statement": "Multi-year customer contracts in pharma/agro intermediates pass through benzene price changes on a monthly/quarterly reset.",
+    "annual_report_url": "https://www.aarti-industries.com/investors/annual-reports",
+    "ir_portal_url": "https://www.aarti-industries.com/",
+    "credit_rating": "AA / Stable",
+    "rating_agency": "CRISIL"
+  },
+  {
+    "firm_id": "TATACHEM",
+    "firm_name": "Tata Chemicals Ltd",
+    "ticker_nse": "TATACHEM.NS",
+    "bse_code": "500770",
+    "sub_sector": "Basic Chemistry (Soda Ash, Bicarbonate) & Specialty",
+    "main_feedstocks": [
+      "Limestone",
+      "Metallurgical Coke",
+      "Industrial Salt / Brine",
+      "Trona Ore",
+      "Thermal Coal / Gas"
+    ],
+    "import_exposure_note": "Low domestic feedstock import (~15-25% for met coke/coal), high global energy/freight sensitivity across US/UK/Kenya plants",
+    "pass_through_tier": "Low-Medium",
+    "pass_through_statement": "B2B contracts seek energy and freight pass-through, though Chinese soda ash oversupply caps full pricing power in downcycles.",
+    "annual_report_url": "https://www.tatachemicals.com/upload/pdf/integrated-annual-report-fy-2024-25.pdf",
+    "ir_portal_url": "https://www.tatachemicals.com/investors/financial-reports",
+    "credit_rating": "AA+ / Stable",
+    "rating_agency": "CRISIL"
+  }
+]

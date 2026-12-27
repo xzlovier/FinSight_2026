@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finsight-chem"
+version = "0.1.0"
+description = "FinSight-Chem: Financial & Risk Intelligence for Indian Chemical Engineering Firms"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "pydantic>=2.7.0",
+    "pymupdf>=1.24.0",
+    "pypdf>=4.0.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "yfinance>=0.2.40",
+    "scipy>=1.12.0",
+    "scikit-learn>=1.4.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+step2 = [
+    "google-genai>=1.0.0",
+    "chromadb>=0.5.0",
+    "sentence-transformers>=3.0.0",
+    "rank-bm25>=0.2.2",
+    "duckdb>=1.0.0",
+]
+step4 = [
+    "langgraph>=0.2.0",
+    "mcp>=1.0.0",
+]
+step5 = [
+    "streamlit>=1.36.0",
+    "plotly>=5.22.0",
+    "pytest>=8.0.0",
+]
