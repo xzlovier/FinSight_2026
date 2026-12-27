@@ -1,0 +1,37 @@
+{
+  "g1_rag_eval": {
+    "n_samples": 30,
+    "mean_faithfulness": 1.0,
+    "mean_answer_relevance": 0.8903,
+    "mean_context_precision": 1.0,
+    "cohens_kappa_judge_vs_human": 0.6512
+  },
+  "g2_paired_bootstrap": {
+    "n_repeats": 3,
+    "trials_per_system": 120,
+    "pipeline_accuracy": {
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n": 120
+    },
+    "pipeline_silent_error_rate": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 120
+    },
+    "baseline_chat_accuracy": {
+      "mean": 0.4833,
+      "ci_low": 0.3917,
+      "ci_high": 0.575,
+      "n": 120
+    },
+    "baseline_chat_silent_error_rate": {
+      "mean": 0.5167,
+      "ci_low": 0.425,
+      "ci_high": 0.6083,
+      "n": 120
+    }
+  }
+}
