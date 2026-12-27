@@ -12,7 +12,7 @@ FinSight-Chem is an end-to-end financial document parsing, grounded RAG, credit 
 | Step | Roadmap Alignment | Core Deliverables | Status |
 | :--- | :--- | :--- | :--- |
 | **Step 1** | Week 0 & Week 1 | Local Git repo & hygiene, 5-firm chemical engineering dataset (FY25 consolidated), Indian number/unit regex normalizer, PyMuPDF PDF Parser v0, 7 financial ratios & feedstock value-chain table | **Completed** |
-| **Step 2** | Week 2 | Section/table-aware chunking, Hybrid RAG (BM25 + dense embeddings + RRF), Pydantic structured extraction, grounding/abstention, DuckDB analytics, Hit-rate@5 & MRR benchmark | Pending |
+| **Step 2** | Week 2 | Section/table-aware chunking, Hybrid RAG (BM25 + dense embeddings + RRF), Pydantic structured extraction, grounding/abstention, DuckDB analytics, Hit-rate@5 & MRR benchmark | **Completed** |
 | **Step 3** | Week 3 | Strict INR crore & standalone/consolidated scope validation, accounting cross-check reconciliation, error taxonomy gold set, Altman $Z''$-score & CRISIL/ICRA rating comparison | Pending |
 | **Step 4** | Week 4 | 10,000-path Monte Carlo EBITDA simulation under feedstock/FX shocks, 95% VaR & CVaR, pass-through sensitivity tables, LangGraph tool-calling agent (+ MCP server) | Pending |
 | **Step 5** | Week 5 | Faithfulness & accuracy eval with bootstrap 95% CIs, Streamlit dashboard (firm selector, metrics, flags, grounded chat), final risk memos & demo | Pending |

@@ -1,0 +1,148 @@
+{
+  "corpus_chunks": 30,
+  "dev_count": 15,
+  "test_count": 15,
+  "global_retrieval_metrics": {
+    "dense": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 30.0
+    },
+    "bm25": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 30.0
+    },
+    "hybrid_rrf": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 30.0
+    }
+  },
+  "test_retrieval_metrics": {
+    "dense": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 15.0
+    },
+    "bm25": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 15.0
+    },
+    "hybrid_rrf": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 15.0
+    }
+  },
+  "firm_filtered_retrieval_metrics": {
+    "dense": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 30.0
+    },
+    "bm25": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 30.0
+    },
+    "hybrid_rrf": {
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "n_questions": 30.0
+    }
+  },
+  "abstention_eval": {
+    "total": 10.0,
+    "abstained": 10.0,
+    "abstention_rate": 1.0,
+    "false_answer_rate": 0.0
+  },
+  "structured_extractions": [
+    {
+      "attempts": 1,
+      "firm_id": "DEEPAKNTR",
+      "field_name": "Revenue from Operations",
+      "value": 8282.0,
+      "unit": "INR_crore",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "quote": "| Revenue from Operations | 8282.00 |",
+      "page": 142
+    },
+    {
+      "attempts": 1,
+      "firm_id": "DEEPAKNTR",
+      "field_name": "Operating EBITDA",
+      "value": 1092.0,
+      "unit": "INR_crore",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "quote": "| Operating EBITDA | 1092.00 |",
+      "page": 142
+    },
+    {
+      "attempts": 1,
+      "firm_id": "SRF",
+      "field_name": "Total Borrowings (Total Debt)",
+      "value": 4641.0,
+      "unit": "INR_crore",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "quote": "| Total Borrowings (Total Debt) | 4641.00 |",
+      "page": 145
+    },
+    {
+      "attempts": 1,
+      "firm_id": "GNFC",
+      "field_name": "Total Equity / Net Worth",
+      "value": 8198.0,
+      "unit": "INR_crore",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "quote": "| Total Equity / Net Worth | 8198.00 |",
+      "page": 145
+    },
+    {
+      "attempts": 1,
+      "firm_id": "TATACHEM",
+      "field_name": "Capital Expenditure / Purchase of PPE (Capex)",
+      "value": 2005.0,
+      "unit": "INR_crore",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "quote": "| Capital Expenditure / Purchase of PPE (Capex) | 2005.00 |",
+      "page": 148
+    }
+  ],
+  "top3_nd_ebitda_fy25": [
+    {
+      "firm_id": "AARTIIND",
+      "firm_name": "Aarti Industries Ltd",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "nd_to_ebitda": 3.53,
+      "net_debt_crore": 3589.6,
+      "credit_rating": "CRISIL AA / Stable"
+    },
+    {
+      "firm_id": "TATACHEM",
+      "firm_name": "Tata Chemicals Ltd",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "nd_to_ebitda": 3.34,
+      "net_debt_crore": 6524.0,
+      "credit_rating": "CRISIL AA+ / Stable"
+    },
+    {
+      "firm_id": "SRF",
+      "firm_name": "SRF Ltd",
+      "fy": "FY25",
+      "scope": "consolidated",
+      "nd_to_ebitda": 1.45,
+      "net_debt_crore": 4307.0,
+      "credit_rating": "CRISIL AA+ / Stable"
+    }
+  ]
+}

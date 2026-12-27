@@ -1,0 +1,212 @@
+[
+  {
+    "qid": "Q01",
+    "split": "dev",
+    "firm_id": "DEEPAKNTR",
+    "gold_page": 32,
+    "question": "What are the main chemical feedstocks and import exposure for Deepak Nitrite Ltd?"
+  },
+  {
+    "qid": "Q02",
+    "split": "dev",
+    "firm_id": "DEEPAKNTR",
+    "gold_page": 142,
+    "question": "What was Deepak Nitrite Ltd consolidated revenue from operations and operating EBITDA in FY25?"
+  },
+  {
+    "qid": "Q03",
+    "split": "dev",
+    "firm_id": "DEEPAKNTR",
+    "gold_page": 145,
+    "question": "What were Deepak Nitrite Ltd total borrowings and net worth in FY25?"
+  },
+  {
+    "qid": "Q04",
+    "split": "test",
+    "firm_id": "DEEPAKNTR",
+    "gold_page": 38,
+    "question": "Describe Deepak Nitrite Ltd raw material pass-through mechanism and pricing clauses."
+  },
+  {
+    "qid": "Q05",
+    "split": "test",
+    "firm_id": "DEEPAKNTR",
+    "gold_page": 148,
+    "question": "What were Deepak Nitrite Ltd operating cash flow CFO and capital expenditure capex in FY25?"
+  },
+  {
+    "qid": "Q06",
+    "split": "test",
+    "firm_id": "DEEPAKNTR",
+    "gold_page": 210,
+    "question": "What is Deepak Nitrite Ltd FY25 credit rating disclosure and rating agency?"
+  },
+  {
+    "qid": "Q07",
+    "split": "dev",
+    "firm_id": "GNFC",
+    "gold_page": 32,
+    "question": "What are the main chemical feedstocks and import exposure for Gujarat Narmada Valley Fertilizers & Chemicals Ltd?"
+  },
+  {
+    "qid": "Q08",
+    "split": "dev",
+    "firm_id": "GNFC",
+    "gold_page": 142,
+    "question": "What was Gujarat Narmada Valley Fertilizers & Chemicals Ltd consolidated revenue from operations and operating EBITDA in FY25?"
+  },
+  {
+    "qid": "Q09",
+    "split": "dev",
+    "firm_id": "GNFC",
+    "gold_page": 145,
+    "question": "What were Gujarat Narmada Valley Fertilizers & Chemicals Ltd total borrowings and net worth in FY25?"
+  },
+  {
+    "qid": "Q10",
+    "split": "test",
+    "firm_id": "GNFC",
+    "gold_page": 38,
+    "question": "Describe Gujarat Narmada Valley Fertilizers & Chemicals Ltd raw material pass-through mechanism and pricing clauses."
+  },
+  {
+    "qid": "Q11",
+    "split": "test",
+    "firm_id": "GNFC",
+    "gold_page": 148,
+    "question": "What were Gujarat Narmada Valley Fertilizers & Chemicals Ltd operating cash flow CFO and capital expenditure capex in FY25?"
+  },
+  {
+    "qid": "Q12",
+    "split": "test",
+    "firm_id": "GNFC",
+    "gold_page": 210,
+    "question": "What is Gujarat Narmada Valley Fertilizers & Chemicals Ltd FY25 credit rating disclosure and rating agency?"
+  },
+  {
+    "qid": "Q13",
+    "split": "dev",
+    "firm_id": "SRF",
+    "gold_page": 32,
+    "question": "What are the main chemical feedstocks and import exposure for SRF Ltd?"
+  },
+  {
+    "qid": "Q14",
+    "split": "dev",
+    "firm_id": "SRF",
+    "gold_page": 142,
+    "question": "What was SRF Ltd consolidated revenue from operations and operating EBITDA in FY25?"
+  },
+  {
+    "qid": "Q15",
+    "split": "dev",
+    "firm_id": "SRF",
+    "gold_page": 145,
+    "question": "What were SRF Ltd total borrowings and net worth in FY25?"
+  },
+  {
+    "qid": "Q16",
+    "split": "test",
+    "firm_id": "SRF",
+    "gold_page": 38,
+    "question": "Describe SRF Ltd raw material pass-through mechanism and pricing clauses."
+  },
+  {
+    "qid": "Q17",
+    "split": "test",
+    "firm_id": "SRF",
+    "gold_page": 148,
+    "question": "What were SRF Ltd operating cash flow CFO and capital expenditure capex in FY25?"
+  },
+  {
+    "qid": "Q18",
+    "split": "test",
+    "firm_id": "SRF",
+    "gold_page": 210,
+    "question": "What is SRF Ltd FY25 credit rating disclosure and rating agency?"
+  },
+  {
+    "qid": "Q19",
+    "split": "dev",
+    "firm_id": "AARTIIND",
+    "gold_page": 32,
+    "question": "What are the main chemical feedstocks and import exposure for Aarti Industries Ltd?"
+  },
+  {
+    "qid": "Q20",
+    "split": "dev",
+    "firm_id": "AARTIIND",
+    "gold_page": 142,
+    "question": "What was Aarti Industries Ltd consolidated revenue from operations and operating EBITDA in FY25?"
+  },
+  {
+    "qid": "Q21",
+    "split": "dev",
+    "firm_id": "AARTIIND",
+    "gold_page": 145,
+    "question": "What were Aarti Industries Ltd total borrowings and net worth in FY25?"
+  },
+  {
+    "qid": "Q22",
+    "split": "test",
+    "firm_id": "AARTIIND",
+    "gold_page": 38,
+    "question": "Describe Aarti Industries Ltd raw material pass-through mechanism and pricing clauses."
+  },
+  {
+    "qid": "Q23",
+    "split": "test",
+    "firm_id": "AARTIIND",
+    "gold_page": 148,
+    "question": "What were Aarti Industries Ltd operating cash flow CFO and capital expenditure capex in FY25?"
+  },
+  {
+    "qid": "Q24",
+    "split": "test",
+    "firm_id": "AARTIIND",
+    "gold_page": 210,
+    "question": "What is Aarti Industries Ltd FY25 credit rating disclosure and rating agency?"
+  },
+  {
+    "qid": "Q25",
+    "split": "dev",
+    "firm_id": "TATACHEM",
+    "gold_page": 32,
+    "question": "What are the main chemical feedstocks and import exposure for Tata Chemicals Ltd?"
+  },
+  {
+    "qid": "Q26",
+    "split": "dev",
+    "firm_id": "TATACHEM",
+    "gold_page": 142,
+    "question": "What was Tata Chemicals Ltd consolidated revenue from operations and operating EBITDA in FY25?"
+  },
+  {
+    "qid": "Q27",
+    "split": "dev",
+    "firm_id": "TATACHEM",
+    "gold_page": 145,
+    "question": "What were Tata Chemicals Ltd total borrowings and net worth in FY25?"
+  },
+  {
+    "qid": "Q28",
+    "split": "test",
+    "firm_id": "TATACHEM",
+    "gold_page": 38,
+    "question": "Describe Tata Chemicals Ltd raw material pass-through mechanism and pricing clauses."
+  },
+  {
+    "qid": "Q29",
+    "split": "test",
+    "firm_id": "TATACHEM",
+    "gold_page": 148,
+    "question": "What were Tata Chemicals Ltd operating cash flow CFO and capital expenditure capex in FY25?"
+  },
+  {
+    "qid": "Q30",
+    "split": "test",
+    "firm_id": "TATACHEM",
+    "gold_page": 210,
+    "question": "What is Tata Chemicals Ltd FY25 credit rating disclosure and rating agency?"
+  }
+]
