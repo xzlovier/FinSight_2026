@@ -1,0 +1,170 @@
+{
+  "monte_carlo_summary": [
+    {
+      "firm_id": "DEEPAKNTR",
+      "firm_name": "Deepak Nitrite Ltd",
+      "n_paths": 10000,
+      "seed": 42,
+      "confidence_level": 0.95,
+      "base_ebitda_crore": 1092.0,
+      "mean_sim_ebitda_crore": 1094.82,
+      "std_sim_ebitda_crore": 385.02,
+      "p05_ebitda_crore": 455.41,
+      "var_95_loss_crore": 636.59,
+      "cvar_95_loss_crore": 795.21,
+      "var_pct_of_ebitda": 58.3,
+      "cvar_ge_var": true,
+      "prob_ebitda_drop_20pct": 0.2776
+    },
+    {
+      "firm_id": "GNFC",
+      "firm_name": "Gujarat Narmada Valley Fertilizers & Chemicals Ltd",
+      "n_paths": 10000,
+      "seed": 42,
+      "confidence_level": 0.95,
+      "base_ebitda_crore": 615.0,
+      "mean_sim_ebitda_crore": 618.05,
+      "std_sim_ebitda_crore": 414.13,
+      "p05_ebitda_crore": -69.59,
+      "var_95_loss_crore": 684.59,
+      "cvar_95_loss_crore": 855.28,
+      "var_pct_of_ebitda": 111.32,
+      "cvar_ge_var": true,
+      "prob_ebitda_drop_20pct": 0.376
+    },
+    {
+      "firm_id": "SRF",
+      "firm_name": "SRF Ltd",
+      "n_paths": 10000,
+      "seed": 42,
+      "confidence_level": 0.95,
+      "base_ebitda_crore": 2970.0,
+      "mean_sim_ebitda_crore": 2971.42,
+      "std_sim_ebitda_crore": 221.46,
+      "p05_ebitda_crore": 2602.86,
+      "var_95_loss_crore": 367.14,
+      "cvar_95_loss_crore": 457.92,
+      "var_pct_of_ebitda": 12.36,
+      "cvar_ge_var": true,
+      "prob_ebitda_drop_20pct": 0.0042
+    },
+    {
+      "firm_id": "AARTIIND",
+      "firm_name": "Aarti Industries Ltd",
+      "n_paths": 10000,
+      "seed": 42,
+      "confidence_level": 0.95,
+      "base_ebitda_crore": 1016.0,
+      "mean_sim_ebitda_crore": 1017.49,
+      "std_sim_ebitda_crore": 178.85,
+      "p05_ebitda_crore": 721.94,
+      "var_95_loss_crore": 294.06,
+      "cvar_95_loss_crore": 368.89,
+      "var_pct_of_ebitda": 28.94,
+      "cvar_ge_var": true,
+      "prob_ebitda_drop_20pct": 0.1254
+    },
+    {
+      "firm_id": "TATACHEM",
+      "firm_name": "Tata Chemicals Ltd",
+      "n_paths": 10000,
+      "seed": 42,
+      "confidence_level": 0.95,
+      "base_ebitda_crore": 1953.0,
+      "mean_sim_ebitda_crore": 1954.79,
+      "std_sim_ebitda_crore": 262.41,
+      "p05_ebitda_crore": 1518.39,
+      "var_95_loss_crore": 434.61,
+      "cvar_95_loss_crore": 542.31,
+      "var_pct_of_ebitda": 22.25,
+      "cvar_ge_var": true,
+      "prob_ebitda_drop_20pct": 0.0716
+    }
+  ],
+  "convergence": [
+    {
+      "firm_id": "DEEPAKNTR",
+      "n_paths": 500,
+      "var_95_loss_crore": 604.46,
+      "cvar_95_loss_crore": 768.79,
+      "mean_sim_ebitda_crore": 1099.34
+    },
+    {
+      "firm_id": "DEEPAKNTR",
+      "n_paths": 1000,
+      "var_95_loss_crore": 615.72,
+      "cvar_95_loss_crore": 758.18,
+      "mean_sim_ebitda_crore": 1107.26
+    },
+    {
+      "firm_id": "DEEPAKNTR",
+      "n_paths": 2500,
+      "var_95_loss_crore": 608.4,
+      "cvar_95_loss_crore": 772.87,
+      "mean_sim_ebitda_crore": 1108.59
+    },
+    {
+      "firm_id": "DEEPAKNTR",
+      "n_paths": 5000,
+      "var_95_loss_crore": 613.61,
+      "cvar_95_loss_crore": 789.25,
+      "mean_sim_ebitda_crore": 1099.58
+    },
+    {
+      "firm_id": "DEEPAKNTR",
+      "n_paths": 10000,
+      "var_95_loss_crore": 636.59,
+      "cvar_95_loss_crore": 795.21,
+      "mean_sim_ebitda_crore": 1094.82
+    }
+  ],
+  "copula_stretch": {
+    "n_paths": 25000,
+    "correlation": 0.35,
+    "t_df": 4,
+    "gaussian_99_joint_loss_crore": 1388.83,
+    "t_copula_99_joint_loss_crore": 1409.19,
+    "tail_amplification_ratio": 1.015,
+    "joint_extreme_exceedance_prob_gaussian": 0.00224,
+    "joint_extreme_exceedance_prob_t": 0.0042
+  },
+  "hedge_stretch": {
+    "hedge_ratio_h_star": 0.9183,
+    "correlation": 0.9401,
+    "unhedged_variance": 0.005001,
+    "hedged_variance": 0.000581,
+    "variance_reduction_pct": 88.38
+  },
+  "agent_router_runs": [
+    {
+      "question": "What are the main feedstocks and import exposure for Deepak Nitrite?",
+      "route": "retrieve",
+      "firm_id": "DEEPAKNTR",
+      "answer": "[retrieve] Quote [DEEPAKNTR, FY25, MD&A, p.32]: \"Deepak Nitrite Ltd (DEEPAKNTR) Main Feedstocks and Import Exposure (Advanced Intermediates & Phenolics): Primary feedstocks consumed include Benzene, Propylene, Cumene, Toluene, Ammonia. Import exposure assessment: Moderate-to-high (~35-45% imported feedstocks like cumene/benzene derivatives; expanding backward integration via DCTL).\" -> Grounded result from Deepak Nitrite Ltd (consolidated, p.32)."
+    },
+    {
+      "question": "Show the top 3 firms by ND/EBITDA in FY25",
+      "route": "sql",
+      "firm_id": null,
+      "answer": "[sql] Executed `SELECT firm_id, firm_name, nd_to_ebitda, net_debt_crore, credit_rating FROM key_ratios ORDER BY nd_to_ebitda DESC LIMIT 3` -> firm_id=AARTIIND, firm_name=Aarti Industries Ltd, nd_to_ebitda=3.53, net_debt_crore=3589.6, credit_rating=CRISIL AA / Stable; firm_id=TATACHEM, firm_name=Tata Chemicals Ltd, nd_to_ebitda=3.34, net_debt_crore=6524.0, credit_rating=CRISIL AA+ / Stable; firm_id=SRF, firm_name=SRF Ltd, nd_to_ebitda=1.45, net_debt_crore=4307.0, credit_rating=CRISIL AA+ / Stable"
+    },
+    {
+      "question": "Simulate 95% VaR and CVaR under feedstock shocks for GNFC",
+      "route": "compute",
+      "firm_id": "GNFC",
+      "answer": "[compute] GNFC (N=10000): Base EBITDA=615.0 Cr, 95% VaR loss=684.59 Cr (111.32%), 95% CVaR loss=855.28 Cr, +20% feedstock shock @ 0% PT=-668.1 Cr."
+    },
+    {
+      "question": "Compute the Altman Z''-score for Aarti Industries",
+      "route": "compute",
+      "firm_id": "AARTIIND",
+      "answer": "[compute] {'firm_id': 'AARTIIND', 'fy': 'FY25', 'field': 'z_double_prime', 'value': 5.92, 'unit': 'score', 'details': {'firm_id': 'AARTIIND', 'firm_name': 'Aarti Industries Ltd', 'fy': 'FY25', 'scope': 'consolidated', 'x1_wc_ta': -0.0514, 'x2_re_ta': 0.4881, 'x3_ebit_ta': 0.0523, 'x4_eq_tl': 1.0176, 'z_double_prime': 5.92, 'z_zone': 'Safe', 'z_implied_rating': 'BBB', 'disclosed_rating': 'AA / Stable'}}"
+    },
+    {
+      "question": "Compare the 5 firms by ROCE %",
+      "route": "sql",
+      "firm_id": null,
+      "answer": "[sql] Executed `SELECT firm_id, firm_name, roce_pct, ebitda_margin_pct FROM key_ratios ORDER BY roce_pct DESC LIMIT 5` -> firm_id=DEEPAKNTR, firm_name=Deepak Nitrite Ltd, roce_pct=12.9, ebitda_margin_pct=13.19; firm_id=SRF, firm_name=SRF Ltd, roce_pct=12.73, ebitda_margin_pct=20.21; firm_id=AARTIIND, firm_name=Aarti Industries Ltd, roce_pct=6.19, ebitda_margin_pct=13.98"
+    }
+  ]
+}

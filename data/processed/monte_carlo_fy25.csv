@@ -1,0 +1,6 @@
+firm_id,firm_name,n_paths,seed,confidence_level,base_ebitda_crore,mean_sim_ebitda_crore,std_sim_ebitda_crore,p05_ebitda_crore,var_95_loss_crore,cvar_95_loss_crore,var_pct_of_ebitda,cvar_ge_var,prob_ebitda_drop_20pct
+DEEPAKNTR,Deepak Nitrite Ltd,10000,42,0.95,1092.0,1094.82,385.02,455.41,636.59,795.21,58.3,True,0.2776
+GNFC,Gujarat Narmada Valley Fertilizers & Chemicals Ltd,10000,42,0.95,615.0,618.05,414.13,-69.59,684.59,855.28,111.32,True,0.376
+SRF,SRF Ltd,10000,42,0.95,2970.0,2971.42,221.46,2602.86,367.14,457.92,12.36,True,0.0042
+AARTIIND,Aarti Industries Ltd,10000,42,0.95,1016.0,1017.49,178.85,721.94,294.06,368.89,28.94,True,0.1254
+TATACHEM,Tata Chemicals Ltd,10000,42,0.95,1953.0,1954.79,262.41,1518.39,434.61,542.31,22.25,True,0.0716
